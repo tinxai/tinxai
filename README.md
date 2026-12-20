@@ -6,9 +6,7 @@ My favorite languages are Python and C++. Along the way, I have also picked up R
 
 ## Selected Work
 
-<img src="assets/work/selected-work-timeline.svg" alt="Selected work timeline: PEEB, HoT, Loan Default Risk Prediction, PageGuide" width="100%" />
-
-<p align="center"><a href="https://pageguide.github.io/"><b>PageGuide</b></a> · <a href="https://highlightedchainofthought.github.io/"><b>HoT</b></a> · <a href="https://github.com/anguyen8/peeb"><b>PEEB</b></a></p>
+<p align="center"><img src="assets/work/path.svg" alt="Timeline: PEEB, HoT, Loan Default Risk Prediction, PageGuide" width="100%" /><br /><a href="https://peeb-naacl.github.io/"><img src="assets/work/card-peeb.svg" alt="PEEB" width="25%" /></a><a href="https://highlightedchainofthought.github.io/"><img src="assets/work/card-hot.svg" alt="HoT: Highlighted Chain of Thought" width="25%" /></a><img src="assets/work/card-loan.svg" alt="Loan Default Risk Prediction" width="25%" /><a href="https://pageguide.github.io/"><img src="assets/work/card-pageguide.svg" alt="PageGuide" width="25%" /></a></p>
 
 <p align="center">
   <a href="https://tinxai.github.io/"><img src="https://img.shields.io/badge/Explore_me-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Explore me" /></a>
