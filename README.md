@@ -6,7 +6,7 @@ My favorite languages are Python and C++. Along the way, I have also picked up R
 
 ## Selected Work
 
-<p align="center"><img src="assets/work/path.svg" alt="Timeline: PEEB, HoT, Loan Default Risk Prediction, PageGuide" width="100%" /><br /><a href="https://peeb-naacl.github.io/"><img src="assets/work/card-peeb-2.svg" alt="PEEB" width="25%" /></a><a href="https://highlightedchainofthought.github.io/"><img src="assets/work/card-hot-2.svg" alt="HoT: Highlighted Chain of Thought" width="25%" /></a><img src="assets/work/card-loan-2.svg" alt="Loan Default Risk Prediction" width="25%" /><a href="https://pageguide.github.io/"><img src="assets/work/card-pageguide-2.svg" alt="PageGuide" width="25%" /></a></p>
+<p align="center"><img src="assets/work/path.svg" alt="Timeline: PEEB, HoT, Loan Default Risk Prediction, PageGuide" width="100%" /><br /><a href="https://peeb-naacl.github.io/"><img src="assets/work/card-peeb-3.svg" alt="PEEB" width="25%" /></a><a href="https://highlightedchainofthought.github.io/"><img src="assets/work/card-hot-3.svg" alt="HoT: Highlighted Chain of Thought" width="25%" /></a><img src="assets/work/card-loan-3.svg" alt="Loan Default Risk Prediction" width="25%" /><a href="https://pageguide.github.io/"><img src="assets/work/card-pageguide-3.svg" alt="PageGuide" width="25%" /></a></p>
 
 <p align="center">
   <a href="https://tinxai.github.io/"><img src="https://img.shields.io/badge/Explore_me-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Explore me" /></a>
