@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Tin Nguyen, Applied AI Researcher and Software Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="iris" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e3a8a"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#334155"/><stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c4b5fd"/><stop offset="1" stop-color="#a5f3fc"/>
+    </linearGradient>
+    <radialGradient id="portal" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity=".55"/><stop offset=".7" stop-color="#6366f1" stop-opacity=".3"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .float { animation: float 3s ease-in-out infinite; }
+    .blink { transform-box: fill-box; transform-origin: center; animation: blink 4s infinite; }
+    .wave { transform-box: fill-box; transform-origin: 85% 90%; animation: wave 1.6s ease-in-out infinite; }
+    .holo { animation: bob 2.6s ease-in-out infinite; }
+    .glow { animation: glow 2s ease-in-out infinite; }
+    .spin { transform-box: fill-box; transform-origin: center; animation: spin 18s linear infinite; }
+    .spin2 { transform-box: fill-box; transform-origin: center; animation: spin 12s linear infinite reverse; }
+    .strand { transform-box: fill-box; transform-origin: top center; animation: sway 3s ease-in-out infinite; }
+    .spark { animation: twinkle 2s ease-in-out infinite; }
+    .s2 { animation-delay: .7s; } .s3 { animation-delay: 1.4s; }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    @keyframes blink { 0%,92%,100% { transform: scaleY(1); } 96% { transform: scaleY(.1); } }
+    @keyframes wave { 0%,100% { transform: rotate(-6deg); } 50% { transform: rotate(8deg); } }
+    @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    @keyframes glow { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes sway { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(3deg); } }
+    @keyframes twinkle { 0%,100% { opacity: .2; } 50% { opacity: 1; } }
+  </style>
+  <rect width="900" height="220" rx="12" fill="url(#bg)"/>
+  <path d="M0 185 C 150 155, 300 215, 450 185 S 750 155, 900 190 V220 H0 Z" fill="#fff" fill-opacity="0.12"/>
+  <path d="M0 200 C 200 175, 350 225, 550 195 S 800 180, 900 205 V220 H0 Z" fill="#fff" fill-opacity="0.12"/>
+
+  <g fill="#fff">
+    <path class="spark" d="M330 40 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z"/>
+    <path class="spark s2" d="M770 50 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/>
+    <path class="spark s3" d="M820 140 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/>
+  </g>
+
+  <g transform="translate(150 0)">
+    <!-- time portal -->
+    <ellipse cx="0" cy="108" rx="86" ry="98" fill="url(#portal)"/>
+    <g class="spin"><ellipse cx="0" cy="108" rx="84" ry="96" fill="none" stroke="url(#ring)" stroke-width="3" stroke-dasharray="4 10" stroke-linecap="round"/></g>
+    <g class="spin2"><ellipse cx="0" cy="108" rx="68" ry="80" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="14 12" stroke-linecap="round"/></g>
+    <ellipse cx="0" cy="203" rx="60" ry="7" fill="#0f172a" fill-opacity="0.2"/>
+
+    <g class="float">
+      <!-- hanfu robe -->
+      <path d="M-42 200 V158 Q-42 134 -16 130 H16 Q42 134 42 158 V200 Z" fill="#f8fafc"/>
+      <path d="M-20 126 L2 172" stroke="#2563eb" stroke-width="9" stroke-linecap="round"/>
+      <path d="M20 126 L-2 172" stroke="#38bdf8" stroke-width="9" stroke-linecap="round"/>
+      <rect x="-42" y="168" width="84" height="13" fill="#1e3a8a"/>
+      <rect x="-42" y="173" width="84" height="2.5" fill="#fbbf24"/>
+      <path d="M12 181 V192" stroke="#fbbf24" stroke-width="1.5"/><circle cx="12" cy="195" r="4.5" fill="#34d399" stroke="#fff" stroke-width="1.2"/>
+      <rect x="-7" y="114" width="14" height="16" fill="#f8d2b5"/>
+
+      <!-- waving wide sleeve -->
+      <g class="wave">
+        <path d="M-36 138 Q-58 148 -80 120 Q-88 102 -70 100 Q-54 104 -34 126Z" fill="#f8fafc" stroke="#bfdbfe" stroke-width="1.5"/>
+        <path d="M-80 120 Q-88 102 -70 100 L-66 112 Q-76 116 -80 120Z" fill="#2563eb"/>
+        <circle cx="-72" cy="94" r="7" fill="#f8d2b5"/>
+        <path d="M-78 91 l-2 -7 M-74 88 l-1 -8 M-70 88 l1 -8 M-66 90 l3 -6" stroke="#f8d2b5" stroke-width="3" stroke-linecap="round"/>
+      </g>
+
+      <!-- holo screen arm -->
+      <path d="M36 138 Q58 148 78 124 Q86 108 70 106 Q54 108 34 126Z" fill="#f8fafc" stroke="#bfdbfe" stroke-width="1.5"/>
+      <path d="M78 124 Q86 108 70 106 L66 118 Q74 120 78 124Z" fill="#2563eb"/>
+      <circle cx="70" cy="100" r="6.5" fill="#f8d2b5"/>
+      <g class="holo">
+        <rect x="64" y="38" width="92" height="56" rx="8" fill="#0b1220" fill-opacity=".72" stroke="#67e8f9" stroke-width="1.8"/>
+        <g class="glow" stroke="#67e8f9" stroke-width="1.5" fill="none">
+          <path d="M82 56 L106 48 M82 56 L106 62 M82 56 L106 78 M106 48 L130 56 M106 62 L130 56 M106 62 L130 76 M106 78 L130 76 M130 56 L144 66 M130 76 L144 66"/>
+        </g>
+        <g fill="#a5f3fc"><circle cx="82" cy="56" r="4"/><circle cx="106" cy="48" r="4"/><circle cx="106" cy="62" r="4"/><circle cx="106" cy="78" r="4"/><circle cx="130" cy="56" r="4"/><circle cx="130" cy="76" r="4"/></g>
+        <circle cx="144" cy="66" r="5" fill="#fde047"/>
+      </g>
+
+      <!-- ears + face -->
+      <path d="M-43 82 Q-48 32 0 30 Q48 32 43 82 Q42 100 34 102 H-34 Q-42 100 -43 82Z" fill="url(#hair)"/>
+      <ellipse cx="-36" cy="84" rx="5" ry="8" fill="#f8d2b5"/><ellipse cx="36" cy="84" rx="5" ry="8" fill="#f8d2b5"/>
+      <path d="M-35 76 Q-35 109 0 117 Q35 109 35 76 Q35 44 0 44 Q-35 44 -35 76Z" fill="#ffe3cf"/>
+
+      <!-- eyes -->
+      <g class="blink">
+        <ellipse cx="-14" cy="86" rx="8.5" ry="11" fill="#fff"/><ellipse cx="-14" cy="87" rx="7" ry="9.5" fill="url(#iris)"/><ellipse cx="-14" cy="88" rx="3.5" ry="5.5" fill="#0b1220"/>
+        <circle cx="-16.8" cy="82.5" r="3" fill="#fff"/><circle cx="-10.5" cy="91.5" r="1.5" fill="#fff"/>
+        <ellipse cx="14" cy="86" rx="8.5" ry="11" fill="#fff"/><ellipse cx="14" cy="87" rx="7" ry="9.5" fill="url(#iris)"/><ellipse cx="14" cy="88" rx="3.5" ry="5.5" fill="#0b1220"/>
+        <circle cx="11.2" cy="82.5" r="3" fill="#fff"/><circle cx="17.5" cy="91.5" r="1.5" fill="#fff"/>
+      </g>
+      <path d="M-23 79 Q-14 74 -5 79 M23 79 Q14 74 5 79" fill="none" stroke="#0f172a" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M-25 68 Q-15 63 -6 67 M25 68 Q15 63 6 67" fill="none" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/>
+      <ellipse cx="-24" cy="100" rx="6" ry="3.5" fill="#fb7185" fill-opacity=".5"/><ellipse cx="24" cy="100" rx="6" ry="3.5" fill="#fb7185" fill-opacity=".5"/>
+      <path d="M-1 97 q1 2 2 0" fill="none" stroke="#e8a98c" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M-7 102 Q0 111 7 102 Z" fill="#f87171" stroke="#9f1239" stroke-width="1.5" stroke-linejoin="round"/>
+
+      <!-- bangs, side locks, top knot -->
+      <path d="M-41 82 Q-46 38 0 36 Q46 38 41 82 Q38 60 24 54 Q14 66 4 52 Q-6 68 -16 54 Q-30 62 -41 82Z" fill="url(#hair)"/>
+      <path d="M-37 72 Q-43 100 -38 114 Q-32 98 -32 76Z" fill="url(#hair)"/><path d="M37 72 Q43 100 38 114 Q32 98 32 76Z" fill="url(#hair)"/>
+      <path d="M-26 44 Q-10 34 10 38" fill="none" stroke="#94a3b8" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="0" cy="26" r="12" fill="url(#hair)"/>
+      <rect x="-8" y="34" width="16" height="5" rx="2" fill="#2563eb"/>
+      <path d="M-16 20 L18 30" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/><circle cx="-16" cy="20" r="3" fill="#34d399"/>
+    </g>
+  </g>
+
+  <text x="590" y="110" text-anchor="middle" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="50" font-weight="700" fill="#fff">Tin Nguyen</text>
+  <text x="590" y="146" text-anchor="middle" font-family="'Avenir Next','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" fill="#e0f2fe">Applied AI Researcher · Software Engineer</text>
+</svg>
