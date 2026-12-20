@@ -2,7 +2,7 @@
 
 Hi, I am **Tin Nguyen**, an Applied AI Researcher and Software Engineer, who is passionate about building trustworthy and safe AI systems. My work spans AI agents, computer vision, OCR, and trustworthy AI.
 
-My favorite languages are Python and C++. Along the way, I have also picked up Rust, JavaScript, TypeScript, Java, and C#, and I like building with tools such as PyTorch, React, and FastAPI.
+My favorite languages are Python and C++. Along the way, I have also picked up Rust, JavaScript, TypeScript, Java, and C#.
 
 ## Selected Work
 
