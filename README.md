@@ -2,16 +2,51 @@
 
 Hi, I am **Tin Nguyen**, an Applied AI Researcher and Software Engineer, who is passionate about building trustworthy and safe AI systems. My work spans AI agents, computer vision, OCR, and trustworthy AI.
 
-My favorite languages are Python and Rust. Along the way, I have also picked up JavaScript, TypeScript, C++, Java, and C#, and I like building with tools such as PyTorch, React, and FastAPI.
+My favorite languages are Python and C++. Along the way, I have also picked up Rust, JavaScript, TypeScript, Java, and C#, and I like building with tools such as PyTorch, React, and FastAPI.
 
 ## Selected Work
 
-| Work | Venue / Recognition |
-| :--- | ---: |
-| **[PageGuide](https://pageguide.github.io/)** — An AI web agent that highlights text, charts, and maps supporting an answer and guides users through web tasks. | ![Accepted at NeurIPS I-Eval Workshop](https://img.shields.io/badge/NeurIPS_I--Eval_Workshop-2563EB?style=flat-square) |
-| **[HoT: Highlighted Chain of Thought](https://highlightedchainofthought.github.io/)** — A prompting and fine-tuning method that helps language models identify the facts supporting their answers. | ![Published in TMLR](https://img.shields.io/badge/TMLR-0F766E?style=flat-square) |
-| **[PEEB](https://github.com/anguyen8/peeb)** — An interpretable image classifier based on editable descriptions of object parts. | ![Published at NAACL](https://img.shields.io/badge/NAACL-7C3AED?style=flat-square) |
-| **Loan Default Risk Prediction** — A Regions Banking Hackathon project evaluated on 7,500 real applications, achieving the top AUC score. | <a href="https://www.regions.com/"><img src="assets/logos/regions.svg" alt="Regions" width="110" /></a><br />![2nd place at Regions Hackathon](https://img.shields.io/badge/Regions_Hackathon-2nd_Place-D4A017?style=flat-square) |
+<sub>Click a project to expand it.</sub>
+
+<details>
+<summary><b>PageGuide</b> &nbsp; <img src="https://img.shields.io/badge/NeurIPS_I--Eval_Workshop-2563EB?style=flat-square" alt="NeurIPS I-Eval Workshop" align="right" /></summary>
+<br />
+
+An AI web agent that highlights text, charts, and maps supporting an answer and guides users through web tasks.
+
+🔗 [pageguide.github.io](https://pageguide.github.io/)
+<br /><br />
+</details>
+
+<details>
+<summary><b>HoT: Highlighted Chain of Thought</b> &nbsp; <img src="https://img.shields.io/badge/TMLR-0F766E?style=flat-square" alt="TMLR" align="right" /></summary>
+<br />
+
+A prompting and fine-tuning method that helps language models identify the facts supporting their answers.
+
+🔗 [highlightedchainofthought.github.io](https://highlightedchainofthought.github.io/)
+<br /><br />
+</details>
+
+<details>
+<summary><b>PEEB</b> &nbsp; <img src="https://img.shields.io/badge/NAACL-7C3AED?style=flat-square" alt="NAACL" align="right" /></summary>
+<br />
+
+An interpretable image classifier based on editable descriptions of object parts.
+
+🔗 [github.com/anguyen8/peeb](https://github.com/anguyen8/peeb)
+<br /><br />
+</details>
+
+<details>
+<summary><b>Loan Default Risk Prediction</b> &nbsp; <img src="https://img.shields.io/badge/Regions_Hackathon-2nd_Place-D4A017?style=flat-square" alt="2nd place at Regions Hackathon" align="right" /></summary>
+<br />
+
+A Regions Banking Hackathon project evaluated on 7,500 real applications, achieving the top AUC score.
+
+<a href="https://www.regions.com/"><img src="assets/logos/regions.svg" alt="Regions" width="110" /></a>
+<br /><br />
+</details>
 
 <p align="center">
   <a href="https://tinxai.github.io/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
