@@ -1,4 +1,4 @@
-<p align="center"><a href="https://tinxai.github.io/"><img src="assets/banner/header-researcher-5.svg" alt="Tin Nguyen, Applied AI Researcher" width="100%" /></a></p>
+<p align="center"><a href="https://tinxai.github.io/"><img src="assets/banner/header-researcher-6.svg" alt="Tin Nguyen, Applied AI Researcher" width="100%" /></a></p>
 
 Hi, I am **Tin Nguyen**, an Applied AI Researcher and Software Engineer, who is passionate about building trustworthy and safe AI systems. My work spans AI agents, computer vision, OCR, and trustworthy AI.
 
